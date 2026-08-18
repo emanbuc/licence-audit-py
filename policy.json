@@ -1,0 +1,8 @@
+{
+  "deny_categories": ["non_commercial", "network_copyleft", "strong_copyleft"],
+  "review_categories": ["weak_copyleft"],
+  "allow_categories": ["permissive"],
+  "deny_licenses": ["SSPL-1.0", "BUSL-1.1", "Elastic-2.0", "Commons-Clause"],
+  "exceptions": {"chardet": "uso come libreria dinamica non modificata - ticket LEGAL-142"},
+  "unknown_verdict": "review"
+}
